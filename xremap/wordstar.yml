@@ -115,6 +115,7 @@ keymap:
     window:
       only: ["/^[✳⠐⠂◑◐] /"]  # special unicode chars claude window titles starts with when thinking (⠐ or ⠂) or not (✳ - not an asterisk).
     remap:
+      C-v: C-v  # let claude get raw Ctrl-v so it can paste images via xclip (otherwise C-v mapping in terminal-overrides below would apply)
       CapsLock-backspace: [C-right, right, C-w]
       C-delete: [C-right, right, C-w]
 
